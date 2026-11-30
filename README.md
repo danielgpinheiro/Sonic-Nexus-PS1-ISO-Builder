@@ -154,6 +154,7 @@ The executable in `bin/` is built from a PS1 port of the
   and contributors.
 - **Loading icon**: "Sonic-Spinning" GIF by
   [SoniczheFan87686](https://tenor.com/en-GB/users/soniczhefan87686).
+- **QA testing:** [juiceala](https://retrogametalk.com/members/juiceala.27541/).
 
 Licensed under the RSDKv2 decompilation license ([LICENSE.md](LICENSE.md)). **Not for commercial
 use. No game assets are distributed** — you build the disc from your own download of the game.
